@@ -1,0 +1,1 @@
+-- Deliberately no seeded users or credentials. Register synthetic users via the API.
